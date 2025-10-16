@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/aanch/Downloads/movie_rec/mlruns/382400639309802263/models/m-b9a9788ead664440a2eb3b6589ac5ee2/artifacts
+creation_timestamp: 1760635973163
+experiment_id: '382400639309802263'
+last_updated_timestamp: 1760635976303
+model_id: m-b9a9788ead664440a2eb3b6589ac5ee2
+model_type: null
+name: model
+source_run_id: 1edff6e991974cd391f435150903e034
+status: 2
+status_message: null

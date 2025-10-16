@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/aanch/Downloads/movie_rec/mlruns/382400639309802263/b44b84c108224ec38b8c557cda63f5b2/artifacts
+end_time: 1760635968662
+entry_point_name: ''
+experiment_id: '382400639309802263'
+lifecycle_stage: active
+run_id: b44b84c108224ec38b8c557cda63f5b2
+run_name: TFIDF Only (Baseline)
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760635961927
+status: 3
+tags: []
+user_id: aanch

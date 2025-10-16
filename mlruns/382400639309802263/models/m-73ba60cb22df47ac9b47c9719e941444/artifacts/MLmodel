@@ -1,0 +1,14 @@
+artifact_path: file:///C:/Users/aanch/Downloads/movie_rec/mlruns/382400639309802263/models/m-73ba60cb22df47ac9b47c9719e941444/artifacts
+flavors:
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.7.2
+mlflow_version: 3.5.0
+model_id: m-73ba60cb22df47ac9b47c9719e941444
+model_size_bytes: 2271605
+model_uuid: m-73ba60cb22df47ac9b47c9719e941444
+prompts: null
+run_id: b07743218a9342acb2f77bbcff62b231
+utc_time_created: '2025-10-16 17:32:49.378976'
